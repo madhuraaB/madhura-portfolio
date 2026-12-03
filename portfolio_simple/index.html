@@ -10,526 +10,367 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 
 <body>
+
+<div class="animated-background">
+    <div class="glow-orb orb-one"></div>
+    <div class="glow-orb orb-two"></div>
+    <div class="glow-orb orb-three"></div>
+
+    <div class="floating-particles">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+    </div>
+</div>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
   <header class="site-header">
     <nav class="navbar container" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Madhura Bhuvad home">
-        Madhura <span>Bhuvad</span>
-      </a>
+      <a class="brand" href="#home" aria-label="Madhura Bhuvad home">Madhura <span>Bhuvad.</span></a>
 
-      <button
-        class="menu-toggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="nav-links"
-        aria-label="Open navigation menu">
-        <span></span>
-        <span></span>
-        <span></span>
+      <button class="menu-toggle" type="button" aria-expanded="false"
+        aria-controls="nav-links" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
       </button>
 
       <div class="nav-links" id="nav-links">
         <a href="#about">About</a>
         <a href="#skills">Toolkit</a>
         <a href="#experience">Experience</a>
-        <a href="#education">Education & Certifications</a>
+        <a href="#education">Education</a>
         <a href="#projects">Projects</a>
         <a href="#resume">Resume</a>
-        <a href="#contact">Contact</a>
+        <a class="nav-contact" href="#contact">Let's connect <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
       </div>
     </nav>
   </header>
 
   <main>
-    <!-- HERO -->
     <section class="hero section" id="home">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+
       <div class="container hero-content">
-        <p class="domains">
-          Data Science <span>|</span> Machine Learning
-          <span>|</span> Artificial Intelligence <span>|</span> Python<span>|</span>Web Devlopment
+        <p class="domains reveal">
+          <span>AI</span><i></i><span>Data</span><i></i><span>ML</span><i></i><span>Python</span>
         </p>
 
-        <h1>
-          Finding patterns in data.
-          <br>
+        <h1 class="reveal">
+          Finding patterns in data.<br>
           <span>Turning insights into action.</span>
         </h1>
 
-        <p class="hero-copy">
-          I enjoy exploring data, developing machine learning solutions,
-          and turning ideas into practical applications that solve
-          meaningful problems.
+        <p class="hero-copy reveal">
+          I’m an Information Technology student who enjoys exploring data,
+          building machine learning solutions, and turning ideas into practical
+          applications that solve meaningful problems.
         </p>
 
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">
-            View Projects <span aria-hidden="true">↗</span>
+        <div class="hero-actions reveal">
+          <a class="button button-primary" href="#projects">Explore my work <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+          <a class="button button-outline" href="#resume">View resume <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="hero-socials reveal" aria-label="Social links">
+          <a href="https://github.com/madhuraaB" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
           </a>
-          <a class="button button-outline" href="#resume">
-            View Resume <span aria-hidden="true">↓</span>
+          <a href="https://www.linkedin.com/in/madhura-bhuvad/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:bhuvadmadhura982@gmail.com" aria-label="Email">
+            <i class="fa-regular fa-envelope"></i>
           </a>
         </div>
-      </div>
 
-      <div class="hero-orb orb-one" aria-hidden="true"></div>
-      <div class="hero-orb orb-two" aria-hidden="true"></div>
+        <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+      </div>
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
     </section>
 
-    <!-- ABOUT -->
     <section class="section section-light" id="about">
       <div class="container two-column">
-        <div>
+        <div class="section-heading reveal">
           <p class="section-kicker">01 / ABOUT</p>
-          <h2>About <span>me</span></h2>
+          <h2>A little <span>about me.</span></h2>
+          <p class="heading-note">Curiosity-led. Data-focused. Always learning.</p>
         </div>
-
-        <div class="section-copy">
+        <div class="section-copy reveal">
           <p>
-            I’m a final-year B.Tech Information Technology student
-            specialising in AI and Robotics, with a strong interest in
-            Data Science, Machine Learning, and Python-based development.
-            I enjoy working with data to discover patterns, build
-            predictive models, and develop useful applications.
+            I’m a final-year B.Tech Information Technology student with a strong
+            interest in Data Science, Machine Learning, and Python-based development.
+            I enjoy working with data to discover patterns, build predictive models,
+            and develop useful applications.
           </p>
           <p>
-            Through academic and personal projects, I’ve explored data
-            preparation, model development, evaluation, and application
-            building. I’m looking to learn from real-world problems,
-            collaborate with teams, and contribute to practical,
-            data-driven solutions.
+            Through academic and personal projects, I’ve explored data preparation,
+            model development, evaluation, and application building. I’m looking to
+            learn from real-world problems, collaborate with teams, and contribute
+            to practical, data-driven solutions.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- TOOLKIT -->
     <section class="section" id="skills">
       <div class="container">
-        <p class="section-kicker">02 / TOOLKIT</p>
-        <h2>Tools I work <span>with.</span></h2>
+        <div class="section-topline reveal">
+          <div>
+            <p class="section-kicker">02 / TOOLKIT</p>
+            <h2>Tools I work <span>with.</span></h2>
+          </div>
+          <p class="section-side-note">A growing toolkit for turning ideas into working solutions.</p>
+        </div>
 
         <div class="skills-grid">
-          <article class="skill-group">
+          <article class="skill-group reveal">
+            <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
             <h3>Programming</h3>
-            <div class="skill-chips">
-              <span>Python</span>
-              <span>Java</span>
-              <span>JavaScript</span>
-              <span>SQL</span>
-            </div>
+            <div class="skill-chips"><span>Python</span><span>Java</span><span>JavaScript</span><span>SQL</span></div>
           </article>
-
-          <article class="skill-group">
+          <article class="skill-group reveal">
+            <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
             <h3>Data Science & ML</h3>
-            <div class="skill-chips">
-              <span>Pandas</span>
-              <span>NumPy</span>
-              <span>Scikit-learn</span>
-              <span>TensorFlow / Keras</span>
-              <span>OpenCV</span>
-              <span>Data Cleaning</span>
-              <span>EDA</span>
-              <span>Feature Engineering</span>
-              <span>Model Evaluation</span>
-            </div>
+            <div class="skill-chips"><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>TensorFlow / Keras</span><span>OpenCV</span><span>Data Cleaning</span><span>EDA</span><span>Feature Engineering</span><span>Model Evaluation</span></div>
           </article>
-
-          <article class="skill-group">
+          <article class="skill-group reveal">
+            <div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div>
             <h3>Web & API Development</h3>
-            <div class="skill-chips">
-              <span>FastAPI</span>
-              <span>Streamlit</span>
-              <span>React</span>
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>REST APIs</span>
-            </div>
+            <div class="skill-chips"><span>FastAPI</span><span>Streamlit</span><span>React</span><span>HTML</span><span>CSS</span><span>REST APIs</span></div>
           </article>
-
-          <article class="skill-group">
+          <article class="skill-group reveal">
+            <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
             <h3>Databases</h3>
-            <div class="skill-chips">
-              <span>MySQL</span>
-              <span>MongoDB</span>
-              <span>SQLite</span>
-            </div>
+            <div class="skill-chips"><span>MySQL</span><span>MongoDB</span><span>SQLite</span></div>
           </article>
-
-          <article class="skill-group">
+          <article class="skill-group reveal">
+            <div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
             <h3>Tools & Platforms</h3>
-            <div class="skill-chips">
-              <span>Git</span>
-              <span>GitHub</span>
-              <span>Jupyter Notebook</span>
-              <span>LabelImg</span>
-              <span>Android Studio</span>
-            </div>
+            <div class="skill-chips"><span>Git</span><span>GitHub</span><span>Jupyter Notebook</span><span>LabelImg</span><span>Android Studio</span></div>
           </article>
-
-          <article class="skill-group">
+          <article class="skill-group reveal">
+            <div class="skill-icon"><i class="fa-solid fa-people-group"></i></div>
             <h3>Professional Skills</h3>
-            <div class="skill-chips">
-              <span>Problem Solving</span>
-              <span>Communication</span>
-              <span>Teamwork</span>
-              <span>Adaptability</span>
-            </div>
+            <div class="skill-chips"><span>Problem Solving</span><span>Communication</span><span>Teamwork</span><span>Adaptability</span></div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- EXPERIENCE -->
     <section class="section section-light" id="experience">
       <div class="container">
-        <p class="section-kicker">03 / EXPERIENCE</p>
-        <h2>Learning through <span>experience.</span></h2>
-
-        <article class="timeline-item">
+        <p class="section-kicker reveal">03 / EXPERIENCE</p>
+        <h2 class="reveal">Learning through <span>experience.</span></h2>
+        <article class="timeline-item reveal">
+          <div class="timeline-date">Dec 2026 – Present</div>
+          <div class="timeline-content">
+            <h3>AI/ML Engineer Intern</h3>
+            <p class="muted">InnovateHive</p>+
+          </div>
+        </article>
+        <article class="timeline-item reveal">
           <div class="timeline-date">Jun – Sep 2026</div>
           <div class="timeline-content">
             <h3>Data Analytics Intern</h3>
-            <p class="muted">Cloud Counselage Pvt. Ltd. · Virtual</p>
-            <p>
-              Worked on a data analytics project involving data
-              preparation, cleaning, exploratory analysis, and insight
-              generation. Used Python-based tools to prepare and analyse
-              structured data for reporting.
-            </p>
+            <p class="muted">Cloud Counselage Pvt. Ltd.</p>
+            <p>Worked on a data analytics project involving data preparation, cleaning, exploratory analysis, and insight generation. Used Python-based tools to prepare and analyse structured data for reporting.</p>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- EDUCATION & CERTIFICATIONS -->
     <section class="section" id="education">
       <div class="container">
-        <p class="section-kicker">04 / EDUCATION & CERTIFICATIONS</p>
-        <h2>Education &amp; <span>certifications.</span></h2>
+        <p class="section-kicker reveal">04 / EDUCATION & CERTIFICATIONS</p>
+        <h2 class="reveal">Education &amp; <span>certifications.</span></h2>
 
-        <article class="timeline-item education-item">
-          <div class="timeline-date">2023 – 2027</div>
-          <div class="timeline-content">
-            <h3>B.Tech in Information Technology — AI & Robotics</h3>
+        <div class="education-cert-layout">
+          <article class="education-card reveal">
+            <p class="education-years">2023 – 2027</p>
+            <div class="education-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h3>B.Tech in Information Technology</h3>
             <p class="muted">Pillai College of Engineering, New Panvel</p>
-            <p>CGPA: <strong>9.66 / 10</strong></p>
+          </article>
+
+          <div class="certifications-panel">
+            <h3 class="certifications-heading">Certifications</h3>
+            <div class="cert-grid">
+              <article class="cert-card reveal"><span class="cert-provider">IIT Bombay Spoken Tutorial</span><h3>Python Certification</h3></article>
+              <article class="cert-card reveal"><span class="cert-provider">Deloitte Australia</span><h3>Data Analytics Job Simulation</h3></article>
+              <article class="cert-card reveal"><span class="cert-provider">TATA</span><h3>Gen AI Powered Data Analytics Job Simulation</h3></article>
+              <article class="cert-card reveal"><span class="cert-provider">Google Cloud</span><h3>Generative AI Program</h3></article>
+              <article class="cert-card reveal"><span class="cert-provider">NPTEL</span><h3>Java Certification</h3></article>
+            </div>
           </div>
-        </article>
-
-        <article class="cert-card">
-            <span class="cert-provider">IIT Bombay Spoken Tutorial</span>
-            <h3>Python Certification</h3>
-          </article>
-
-          <article class="cert-card">
-            <span class="cert-provider">Deloitte Australia</span>
-            <h3>Data Analytics Job Simulation</h3>
-          </article>
-
-
-           <article class="cert-card">
-            <span class="cert-provider">TATA</span>
-            <h3>Gen AI Powered Data Analytics Job Simulation</h3>
-          </article>
-
-        <div class="cert-grid">
-          <article class="cert-card">
-            <span class="cert-provider">Google Cloud</span>
-            <h3>Generative AI Program</h3>
-          </article>
-         
-        
-          <article class="cert-card">
-            <span class="cert-provider">NPTEL</span>
-            <h3>Java Certification</h3>
-          </article>
-
         </div>
       </div>
     </section>
 
-    <!-- PROJECTS -->
     <section class="section section-light" id="projects">
       <div class="container">
-        <p class="section-kicker">05 / PROJECTS</p>
-        <h2>Projects &amp; <span>practical work.</span></h2>
+        <div class="section-topline reveal">
+          <div>
+            <p class="section-kicker">05 / SELECTED WORK</p>
+            <h2>Projects &amp; <span>practical work.</span></h2>
+          </div>
+          <p class="section-side-note">A selection of problems I’ve explored and solutions I’ve built.</p>
+        </div>
 
-        <div class="project-timeline">
-
-  
-
-          <!-- NUTRIVISION -->
-          <article class="project-timeline-item">
-            <div class="project-marker" aria-hidden="true"></div>
-
-            <div class="project-card">
-              <p class="project-category">
-                Data Science · AI/ML · Deep Learning · Computer Vision
-              </p>
-              <h3>NutriVision-AI</h3>
-
-              <p>
-                Developed a 20-class Indian food image classifier and
-                web application that provides food predictions,
-                nutrition details, health scores, and dietary
-                recommendations.
-              </p>
-
-              <div class="tech-line">
-                <strong>TECH STACK</strong>
-                <div class="tech-tags">
-                  <span>Python</span>
-                  <span>TensorFlow</span>
-                  <span>Keras</span>
-                  <span>FastAPI</span>
-                  <span>React</span>
-                  <span>Tailwind CSS</span>
-                  <span>NumPy</span>
-                  <span>Pillow</span>
-                  <span>REST API</span>
-                </div>
-              </div>
-
-              <div class="project-links">
-                <a href="https://nutrivision-ai-web.vercel.app/"
-                   target="_blank" rel="noopener noreferrer">
-                  Live Demo ↗
-                </a>
-              </div>
-            </div>
+        <div class="project-grid">
+          <article class="project-card reveal" tabindex="0" role="button" aria-label="View NutriVision AI project details"
+            data-title="NutriVision AI"
+            data-category="Data Science · AI/ML · Deep Learning · Computer Vision"
+            data-summary="An Indian food recognition web application that identifies food images and presents nutrition information."
+            data-details="Built a 20-class Indian food image classifier and web application. Users can upload an Indian food image to receive a predicted food category, nutrition details, a health score, and dietary recommendations. The image classification model uses MobileNetV2 transfer learning, with a FastAPI backend and React-based interface."
+            data-tech="Python|TensorFlow|Keras|MobileNetV2|FastAPI|React|Tailwind CSS|NumPy|Pillow|REST API"
+            data-demo="https://nutrivision-ai-web.vercel.app/">
+            <div class="project-card-top"><span class="project-number">01</span><span class="project-type">AI / ML</span></div>
+            <div class="project-art art-nutri"><i class="fa-solid fa-leaf"></i><span>01 — VISION & NUTRITION</span></div>
+            <p class="project-category">Data Science · Deep Learning</p>
+            <h3>NutriVision AI</h3>
+            <p class="project-summary">Upload an Indian food image to identify its food category. The app then presents nutrition details, a health score, and dietary recommendations.</p>
+            <div class="project-card-footer"><span>Explore project <i class="fa-solid fa-arrow-right"></i></span><span class="project-open-icon"><i class="fa-solid fa-up-right-from-square"></i></span></div>
           </article>
 
-          <!-- STUDENT PERFORMANCE -->
-          <article class="project-timeline-item">
-            <div class="project-marker" aria-hidden="true"></div>
-
-            <div class="project-card">
-              <p class="project-category">
-                Data Science · Predictive Modelling · Machine Learning
-              </p>
-              <h3>Student Performance Predictor</h3>
-
-              <p>
-                Built a machine learning application to predict exam
-                scores using academic, behavioral, and environmental
-                factors. Performed data cleaning and feature engineering,
-                compared regression models, and deployed an interactive
-                prediction interface.
-              </p>
-
-              <div class="tech-line">
-                <strong>TECH STACK</strong>
-                <div class="tech-tags">
-                  <span>Python</span>
-                  <span>Pandas</span>
-                  <span>NumPy</span>
-                  <span>Scikit-learn</span>
-                  <span>Linear Regression</span>
-                  <span>Random Forest</span>
-                  <span>XGBoost</span>
-                  <span>Streamlit</span>
-                </div>
-              </div>
-
-              <div class="project-links">
-                <a href="https://studentperformancepredictor-dlwto5sjqs6lkwwqx5de79.streamlit.app/"
-                   target="_blank" rel="noopener noreferrer">
-                  Live Demo ↗
-                </a>
-              </div>
-            </div>
+          <article class="project-card reveal" tabindex="0" role="button" aria-label="View Student Performance Predictor project details"
+            data-title="Student Performance Predictor"
+            data-category="Data Science · Predictive Modelling · Machine Learning"
+            data-summary="A machine learning application that estimates exam scores using academic, behavioural, and environmental factors."
+            data-details="Prepared and explored student-related data, performed data cleaning and feature engineering, and compared regression approaches to build an exam-score prediction model. The trained model is presented through an interactive Streamlit application, allowing users to enter relevant factors and explore a prediction."
+            data-tech="Python|Pandas|NumPy|Scikit-learn|Linear Regression|Random Forest|XGBoost|Streamlit"
+            data-demo="https://studentperformancepredictor-dlwto5sjqs6lkwwqx5de79.streamlit.app/">
+            <div class="project-card-top"><span class="project-number">02</span><span class="project-type">MACHINE LEARNING</span></div>
+            <div class="project-art art-student"><i class="fa-solid fa-chart-line"></i><span>02 — PREDICTIVE MODELLING</span></div>
+            <p class="project-category">Data Science · Predictive Modelling</p>
+            <h3>Student Performance Predictor</h3>
+            <p class="project-summary">Uses academic, behavioural, and environmental factors to estimate exam scores. The interactive app lets users explore predictions from their selected inputs.</p>
+            <div class="project-card-footer"><span>Explore project <i class="fa-solid fa-arrow-right"></i></span><span class="project-open-icon"><i class="fa-solid fa-up-right-from-square"></i></span></div>
           </article>
 
-          <!-- SMART OUTFIT -->
-          <article class="project-timeline-item">
-            <div class="project-marker" aria-hidden="true"></div>
-
-            <div class="project-card">
-              <p class="project-category">
-                Machine Learning · Computer Vision · AI
-              </p>
-              <h3>Smart Outfit Recommender</h3>
-
-              <p>
-                Developed a web application for body-shape classification
-                and personalized outfit recommendations using body
-                measurements and visual features. Combined machine
-                learning predictions with rule-based recommendation logic.
-              </p>
-
-              <div class="tech-line">
-                <strong>TECH STACK</strong>
-                <div class="tech-tags">
-                  <span>Python</span>
-                  <span>Flask</span>
-                  <span>OpenCV</span>
-                  <span>MediaPipe</span>
-                  <span>Scikit-learn</span>
-                </div>
-              </div>
-               <div class="project-links">
-                <a href="https://smart-outfit-recommendation.onrender.com/"
-                   target="_blank" rel="noopener noreferrer">
-                  Live Demo ↗
-                </a>
-              </div>
-            </div>
-          </article>
-                  <!-- DARPAN -->
-          <article class="project-timeline-item">
-            <div class="project-marker" aria-hidden="true"></div>
-
-            <div class="project-card">
-              <p class="project-category">
-              AI · ML · Computer Vision · Dark-Pattern Detection
-              </p>
-              <h3>DARPAN — Dark Pattern Detection System</h3>
-
-              <p>
-                Project focused on identifying deceptive design
-                patterns on booking platforms. Contributed to dataset
-                creation, screenshot annotation using LabelImg, and
-                YOLOv8n model training to detect patterns such as hidden
-                fees, false urgency, sneaking, misdirection, interface
-                interference, and obstruction.
-              </p>
-
-              <div class="tech-line">
-                <strong>TECH STACK</strong>
-                <div class="tech-tags">
-                  <span>Python</span>
-                  <span>YOLOv8n</span>
-                  <span>LabelImg</span>
-                  <span>Dataset Creation</span>
-                  <span>Image Annotation</span>
-                  <span>Model Training</span>
-                  <span>OpenCV</span>
-                </div>
-              </div>
-              <p class="contribution-note">
-  <span>✦</span> Tech stack and skills listed above represent my
-  individual contributions to this group project.
-</p>
-            </div>
+          <article class="project-card reveal" tabindex="0" role="button" aria-label="View Smart Outfit Recommender project details"
+            data-title="Smart Outfit Recommender"
+            data-category="Machine Learning · Computer Vision · AI"
+            data-summary="A web application for body-shape classification and personalised outfit recommendations."
+            data-details="Developed a web application that uses visual features and body measurements to support body-shape classification and personalised outfit recommendations. The workflow combines computer-vision components with a machine-learning model and recommendation logic."
+            data-tech="Python|Flask|OpenCV|MediaPipe|Scikit-learn|Random Forest"
+            data-demo="https://smart-outfit-recommendation.onrender.com/">
+            <div class="project-card-top"><span class="project-number">03</span><span class="project-type">COMPUTER VISION</span></div>
+            <div class="project-art art-outfit"><i class="fa-solid fa-shirt"></i><span>03 — PERSONALISATION</span></div>
+            <p class="project-category">Machine Learning · Computer Vision</p>
+            <h3>Smart Outfit Recommender</h3>
+            <p class="project-summary">Uses body measurements and visual features to classify body shape. It combines machine learning with recommendation logic to suggest outfits.</p>
+            <div class="project-card-footer"><span>Explore project <i class="fa-solid fa-arrow-right"></i></span><span class="project-open-icon"><i class="fa-solid fa-up-right-from-square"></i></span></div>
           </article>
 
-          <!-- TRACKIFY -->
-          <article class="project-timeline-item">
-            <div class="project-marker" aria-hidden="true"></div>
+          <article class="project-card reveal" tabindex="0" role="button" aria-label="View DARPAN project details"
+            data-title="DARPAN — Dark Pattern Detection System"
+            data-category="AI · ML · Computer Vision · Dark-Pattern Detection"
+            data-summary="A group project focused on identifying deceptive interface patterns on booking platforms."
+            data-details="Contributed to a system designed to identify deceptive design patterns in booking interfaces. Individual contributions included dataset creation, screenshot annotation using LabelImg, and YOLOv8n model training. Target patterns include hidden fees, false urgency, sneaking, misdirection, interface interference, and obstruction. The project is a group effort; the listed technologies reflect individual contributions."
+            data-tech="Python|YOLOv8n|LabelImg|Dataset Creation|Image Annotation|Model Training|OpenCV">
+            <div class="project-card-top"><span class="project-number">04</span><span class="project-type">COMPUTER VISION</span></div>
+            <div class="project-art art-darpan"><i class="fa-solid fa-shield-halved"></i><span>04 — TRUST & TRANSPARENCY</span></div>
+            <p class="project-category">AI · Computer Vision</p>
+            <h3>DARPAN</h3>
+            <p class="project-summary">Focuses on identifying deceptive design patterns on booking platforms. The project explores patterns such as hidden fees, false urgency, sneaking, and misdirection.</p>
+            <div class="project-card-footer"><span>Explore project <i class="fa-solid fa-arrow-right"></i></span><span class="project-open-icon"><i class="fa-solid fa-up-right-from-square"></i></span></div>
+          </article>
 
-            <div class="project-card">
-              <p class="project-category">
-                Android · Application Development
-              </p>
-              <h3>Trackify — Expense Tracker</h3>
-
-              <p>
-                Built an Android application to record and manage
-                personal expenses, storing expense records locally
-                for easy access.
-              </p>
-
-              <div class="tech-line">
-                <strong>TECH STACK</strong>
-                <div class="tech-tags">
-                  <span>Java</span>
-                  <span>Android Studio</span>
-                  <span>XML</span>
-                  <span>SQLite</span>
-                </div>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/madhuraaB/Trackify"
-                   target="_blank" rel="noopener noreferrer">
-                  Github Repo ↗
-                </a>
-              </div>
-            </div>
+          <article class="project-card reveal" tabindex="0" role="button" aria-label="View Trackify project details"
+            data-title="Trackify — Expense Tracker"
+            data-category="Android · Application Development"
+            data-summary="An Android application for recording and managing personal expenses with local storage."
+            data-details="Built an Android expense-tracking application that lets users record and manage personal expenses. Expense records are stored locally, making them available within the app."
+            data-tech="Java|Android Studio|XML|SQLite"
+            data-github="https://github.com/madhuraaB/Trackify">
+            <div class="project-card-top"><span class="project-number">05</span><span class="project-type">ANDROID</span></div>
+            <div class="project-art art-trackify"><i class="fa-solid fa-wallet"></i><span>05 — PERSONAL FINANCE</span></div>
+            <p class="project-category">Android · Application Development</p>
+            <h3>Trackify</h3>
+            <p class="project-summary">Lets users record and manage personal expenses in an Android application. Expense records are stored locally for convenient access.</p>
+            <div class="project-card-footer"><span>Explore project <i class="fa-solid fa-arrow-right"></i></span><span class="project-open-icon"><i class="fa-solid fa-up-right-from-square"></i></span></div>
           </article>
         </div>
+        <p class="projects-hint reveal"><i class="fa-regular fa-lightbulb"></i> Select any project card to view its details and technology stack.</p>
       </div>
     </section>
 
-    <!-- RESUME -->
     <section class="section section-light" id="resume">
-      <div class="container resume-row">
+      <div class="container resume-panel reveal">
         <div>
           <p class="section-kicker">06 / RESUME</p>
           <h2>Explore my <span>resume.</span></h2>
-          <p class="section-intro">
-            Choose the version most relevant to the opportunity.
-          </p>
+          <p class="section-intro">Choose the version most relevant to the opportunity.</p>
         </div>
-
         <div class="resume-actions">
-          <a class="button button-primary"
-             href="assets/Madhura_Bhuvad_AI_ML.pdf"
-             target="_blank" rel="noopener noreferrer">
-            AI/ML Resume ↗
-          </a>
-
-          <a class="button button-outline-dark"
-             href="assets/Madhura_Bhuvad_Data_Science_Resume.pdf"
-             target="_blank" rel="noopener noreferrer">
-            Data Science Resume ↗
-          </a>
+          <a class="button button-primary" href="assets/Madhura_Bhuvad_AI_ML.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-pdf"></i> AI/ML Resume <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a class="button button-outline-dark" href="assets/Madhura_Bhuvad_Data_Science_Resume.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-pdf"></i> Data Science Resume <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
     <section class="section contact-section" id="contact">
       <div class="container">
-        <p class="section-kicker">07 / CONTACT</p>
-        <h2>Let’s connect.</h2>
-
-        <p class="contact-copy">
-          I’m interested in opportunities in Data Science, Machine
-          Learning, and AI. Feel free to reach out.
-        </p>
+        <p class="section-kicker reveal">07 / CONTACT</p>
+        <h2 class="reveal">Have an opportunity or an idea? <span>Let’s connect.</span></h2>
+        <p class="contact-copy reveal">I’m interested in opportunities in Data Science, Machine Learning, and AI. Feel free to reach out.</p>
 
         <div class="contact-grid">
-          <a href="mailto:bhuvadmadhura982@gmail.com">
-            <span>Email</span>
-            <strong>bhuvadmadhura982@gmail.com</strong>
+          <a class="contact-card reveal" href="mailto:bhuvadmadhura982@gmail.com">
+            <span class="contact-icon"><i class="fa-regular fa-envelope"></i></span><span class="contact-label">Email</span><strong>bhuvadmadhura982@gmail.com</strong><i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
           </a>
-
-          <a href="https://github.com/madhuraaB"
-             target="_blank" rel="noopener noreferrer">
-            <span>GitHub</span>
-            <strong>github.com/madhuraaB ↗</strong>
+          <a class="contact-card reveal" href="https://github.com/madhuraaB" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon"><i class="fa-brands fa-github"></i></span><span class="contact-label">GitHub</span><strong>github.com/madhuraaB</strong><i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
           </a>
-
-          <a href="https://www.linkedin.com/in/madhura-bhuvad/"
-             target="_blank" rel="noopener noreferrer">
-            <span>LinkedIn</span>
-            <strong>View LinkedIn profile ↗</strong>
+          <a class="contact-card reveal" href="https://www.linkedin.com/in/madhura-bhuvad/" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></span><span class="contact-label">LinkedIn</span><strong>View LinkedIn profile</strong><i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
           </a>
-
-          <div class="contact-item">
-            <span>Phone</span>
-            <strong>7385896672</strong>
+          <div class="contact-card reveal">
+            <span class="contact-icon"><i class="fa-solid fa-phone"></i></span><span class="contact-label">Phone</span><strong>7385896672</strong>
           </div>
         </div>
-
-        <a class="button button-primary email-button"
-           href="mailto:bhuvadmadhura982@gmail.com?subject=Portfolio%20Enquiry">
-          Email Me ↗
-        </a>
+        <a class="button button-primary email-button reveal" href="mailto:bhuvadmadhura982@gmail.com?subject=Portfolio%20Enquiry">Send me an email <i class="fa-solid fa-paper-plane"></i></a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© <span id="year"></span> Madhura Bhuvad</span>
-      <a href="#home">Back to top ↑</a>
+      <span>© <span id="year"></span> Madhura Bhuvad. Built with curiosity.</span>
+      <div class="footer-links">
+        <a href="https://github.com/madhuraaB" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/madhura-bhuvad/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#home">Back to top ↑</a>
+      </div>
     </div>
   </footer>
+
+  <dialog class="project-modal" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal-inner">
+      <button class="modal-close" type="button" aria-label="Close project details"><i class="fa-solid fa-xmark"></i></button>
+      <p class="section-kicker" id="modal-category">PROJECT DETAILS</p>
+      <h2 id="modal-title">Project title</h2>
+      <p class="modal-summary" id="modal-summary"></p>
+      <div class="modal-divider"></div>
+      <h3>Overview</h3>
+      <p class="modal-details" id="modal-details"></p>
+      <h3 class="modal-tech-heading">Technology stack</h3>
+      <div class="tech-tags modal-tech" id="modal-tech"></div>
+      <div class="modal-actions" id="modal-actions"></div>
+    </div>
+  </dialog>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
 </body>
 </html>
